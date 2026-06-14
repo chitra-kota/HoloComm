@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HoloComm</string>
+    <string name="app_tagline">Augmented Reality Information Network</string>
+
+    <!-- Permissions -->
+    <string name="permission_camera">Camera access required for AR features</string>
+    <string name="permission_location">Location access required for navigation</string>
+
+    <!-- Modes -->
+    <string name="mode_navigation">Navigation Mode</string>
+    <string name="mode_info">Information Mode</string>
+    <string name="mode_alert">Emergency Alert</string>
+    <string name="mode_scan">OCR Scan</string>
+
+    <!-- Actions -->
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_back">Back</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Messages -->
+    <string name="ar_enabled">AR Overlay Enabled</string>
+    <string name="ar_disabled">AR Overlay Disabled</string>
+</resources>

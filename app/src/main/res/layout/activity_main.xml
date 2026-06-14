@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+    <!-- CameraX Preview -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/cameraPreview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- AR Overlay Canvas -->
+    <com.holocomm.ar.AROverlayView
+        android:id="@+id/arOverlayView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Detected Place Label -->
+    <TextView
+        android:id="@+id/tvDetectedPlace"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="16dp"
+        android:background="@drawable/bg_rounded_dark"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp"
+        android:text=""
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        android:gravity="center" />
+
+    <!-- Mode Selection Buttons (Bottom) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp"
+        android:paddingBottom="24dp"
+        android:background="@drawable/bg_gradient_bottom">
+
+        <Button
+            android:id="@+id/btnNavigation"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_margin="6dp"
+            android:text="🧭 NAV"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:background="@drawable/bg_btn_mode"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:id="@+id/btnInfo"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_margin="6dp"
+            android:text="ℹ️ INFO"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:background="@drawable/bg_btn_mode"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:id="@+id/btnAlert"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_margin="6dp"
+            android:text="🚨 ALERT"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:background="@drawable/bg_btn_mode"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:id="@+id/btnScan"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_margin="6dp"
+            android:text="🔍 SCAN"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:background="@drawable/bg_btn_mode"
+            android:stateListAnimator="@null" />
+    </LinearLayout>
+
+    <!-- Top Controls -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:paddingTop="16dp"
+        android:paddingHorizontal="16dp"
+        android:orientation="horizontal"
+        android:gravity="space-between">
+
+        <ImageView
+            android:id="@+id/ivSettings"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_settings"
+            android:contentDescription="Settings"
+            android:padding="12dp"
+            android:background="@drawable/bg_btn_icon"
+            android:scaleType="centerInside" />
+
+        <ImageView
+            android:id="@+id/ivInfo"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_info"
+            android:contentDescription="Info Panel"
+            android:padding="12dp"
+            android:background="@drawable/bg_btn_icon"
+            android:scaleType="centerInside" />
+    </LinearLayout>
+
+    <!-- Floating Action Buttons (Right Side) -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="end"
+        android:orientation="vertical"
+        android:paddingEnd="16dp"
+        android:paddingTop="100dp"
+        android:paddingBottom="100dp"
+        android:gravity="center">
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/fabArToggle"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginBottom="16dp"
+            android:src="@drawable/ic_ar_on"
+            android:contentDescription="Toggle AR"
+            app:backgroundTint="#00E5FF"
+            app:tint="@android:color/white" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/fabEmergency"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:src="@drawable/ic_emergency"
+            android:contentDescription="Emergency"
+            app:backgroundTint="#FF4444"
+            app:tint="@android:color/white" />
+    </LinearLayout>
+
+</FrameLayout>
